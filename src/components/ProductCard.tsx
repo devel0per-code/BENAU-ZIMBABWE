@@ -1,23 +1,33 @@
+import { useNavigate } from "react-router-dom";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 import { Tag } from "lucide-react";
 
 interface Product {
-  id: number;
-  name: string;
-  description: string;
-  image: string;
-  category: string;
+  readonly id: number;
+  readonly name: string;
+  readonly description: string;
+  readonly image: string;
+  readonly category: string;
 }
 
 interface ProductCardProps {
-  product: Product;
+  readonly product: Product;
 }
 
 export function ProductCard({ product }: ProductCardProps) {
+  const navigate = useNavigate();
+
+  const handleClick = () => {
+    navigate(`/product/${product.id}`);
+  };
+
   return (
-    <div className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 flex flex-col">
+    <button
+      className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 flex flex-col cursor-pointer text-left w-full"
+      onClick={handleClick}
+    >
       <div className="relative h-56 overflow-hidden bg-gray-200">
-        <ImageWithFallback 
+        <ImageWithFallback
           src={product.image}
           alt={product.name}
           className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
@@ -30,10 +40,10 @@ export function ProductCard({ product }: ProductCardProps) {
         </div>
         <h3 className="text-xl mb-2 text-gray-900">{product.name}</h3>
         <p className="text-gray-600 mb-4 flex-1">{product.description}</p>
-        <button className="w-full bg-maroon-700 text-white py-2 px-4 rounded hover:bg-maroon-800 transition-colors">
-          Request Quote
-        </button>
+        <span className="w-full bg-maroon-700 text-white py-2 px-4 rounded hover:bg-maroon-800 transition-colors inline-block text-center">
+          View Details
+        </span>
       </div>
-    </div>
+    </button>
   );
 }
