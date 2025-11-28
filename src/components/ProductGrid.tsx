@@ -96,21 +96,21 @@ const products = [
     id: 14,
     name: "Peanut Roasting Machine",
     description: "Commercial peanut roaster for bulk production",
-    image: "https://images.unsplash.com/photo-1646940930570-35ffcaedfd24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwZWFudXQlMjByb2FzdGluZyUyMG1hY2hpbmV8ZW58MXx8fHwxNzY0MjIyNzYxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    image: "/Automatic-Oil-Seeds-Roaster-550-.avif",
     category: "Processing Equipment"
   },
   {
     id: 15,
     name: "Peanut Deskinner",
     description: "Remove peanut skins quickly and efficiently",
-    image: "https://images.unsplash.com/photo-1646940930570-35ffcaedfd24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwZWFudXQlMjByb2FzdGluZyUyMG1hY2hpbmV8ZW58MXx8fHwxNzY0MjIyNzYxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-    category: "Processing Equipment"
+    image: "/peanut butter deskinner.jpg",
+    category: "public/peanut butter deskinner.jpg"
   },
   {
     id: 16,
     name: "Grinding Mill",
     description: "High-capacity grain and maize grinding mill",
-    image: "https://images.unsplash.com/photo-1753153012179-12b677adbcaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxncmluZGluZyUyMG1pbGwlMjBtYWNoaW5lfGVufDF8fHx8MTc2NDIyMjc2MXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    image: "/grinding mill.webp",
     category: "Processing Equipment"
   },
   {
@@ -124,7 +124,7 @@ const products = [
     id: 18,
     name: "Farm Trailers",
     description: "Durable trailers for transporting equipment and produce",
-    image: "https://images.unsplash.com/photo-1758243954976-049822ad9d8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmYXJtJTIwdHJhaWxlciUyMGVxdWlwbWVudHxlbnwxfHx8fDE3NjQyMjI3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    image: "trailer.jpg",
     category: "Transport Equipment"
   },
   {
