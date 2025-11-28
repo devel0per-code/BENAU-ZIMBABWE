@@ -25,12 +25,12 @@ export function ProductCard({ product }: ProductCardProps) {
       </div>
       <div className="p-5 flex-1 flex flex-col">
         <div className="flex items-center gap-2 mb-2">
-          <Tag className="w-4 h-4 text-green-600" />
-          <span className="text-sm text-green-600">{product.category}</span>
+          <Tag className="w-4 h-4 text-maroon-600" />
+          <span className="text-sm text-maroon-600">{product.category}</span>
         </div>
         <h3 className="text-xl mb-2 text-gray-900">{product.name}</h3>
         <p className="text-gray-600 mb-4 flex-1">{product.description}</p>
-        <button className="w-full bg-green-700 text-white py-2 px-4 rounded hover:bg-green-800 transition-colors">
+        <button className="w-full bg-maroon-700 text-white py-2 px-4 rounded hover:bg-maroon-800 transition-colors">
           Request Quote
         </button>
       </div>
