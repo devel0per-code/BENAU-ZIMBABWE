@@ -48,7 +48,7 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-maroon-400 flex-shrink-0" />
-                <span>+263 XXX XXXX</span>
+                <span>+263 71 970 7774</span>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-maroon-400 flex-shrink-0" />
@@ -59,7 +59,7 @@ export function Footer() {
         </div>
         
         <div className="border-t border-gray-800 pt-8 text-center text-gray-400">
-          <p>&copy; 2025 Benau Zimbabwe. All rights reserved. | Agricultural Equipment Specialists</p>
+          <p>&copy; 2026 Benau Zimbabwe. All rights reserved. | Agricultural Equipment Specialists</p>
         </div>
       </div>
     </footer>
