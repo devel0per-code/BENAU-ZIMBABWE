@@ -1,4 +1,4 @@
-name: Jekyll site CI
+name: Deploy Vite site
 
 on:
   push:
@@ -19,15 +19,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-        id: pages
-      - name: Build the site in the jekyll/builder container
-        run: |
-          docker run --rm \
-            -v ${{ github.workspace }}:/srv/jekyll \
-            jekyll/builder:latest /bin/bash -c \
-            "chmod -R 777 /srv/jekyll && jekyll build --future --baseurl '${{ steps.pages.outputs.base_path }}'"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
       - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
 
   deploy:
     needs: build
